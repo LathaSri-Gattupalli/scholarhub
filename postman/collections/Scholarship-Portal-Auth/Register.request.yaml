@@ -1,0 +1,25 @@
+$kind: http-request
+name: Register
+method: POST
+url: 'http://localhost:5000/api/auth/register'
+order: 500
+headers:
+  - key: Content-Type
+    value: application/json
+body:
+  type: json
+  content: |-
+    {
+      "name": "Test User",
+      "email": "testuser@example.com",
+      "password": "password123",
+      "country": "India",
+      "state": "Telangana",
+      "university": "Osmania University",
+      "course": "Computer Science",
+      "degreeLevel": "Undergraduate",
+      "cgpa": 8.5,
+      "category": "General",
+      "annualIncome": 300000,
+      "gender": "Female"
+    }

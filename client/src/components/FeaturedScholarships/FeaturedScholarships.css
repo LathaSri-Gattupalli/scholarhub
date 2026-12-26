@@ -1,0 +1,28 @@
+.featured {
+  background: #f8fafc;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 50px;
+  gap: 30px;
+}
+
+.section-header h2 {
+  margin-bottom: 10px;
+}
+
+.featured-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  gap: 30px;
+}
+
+@media(max-width:768px) {
+  .section-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

@@ -1,0 +1,586 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+
+  background: rgba(255, 255, 255, 0.96);
+
+  border-bottom: 1px solid transparent;
+
+  transition: all 0.25s ease;
+}
+
+.navbar.sticky {
+  box-shadow: 0 5px 20px rgba(15, 23, 42, 0.08);
+  border-bottom-color: var(--border);
+}
+
+
+/* =========================================
+   NAVBAR CONTAINER
+========================================= */
+
+.navbar-container {
+  width: min(1180px, 92%);
+  height: 75px;
+
+  margin: 0 auto;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+
+/* =========================================
+   LOGO
+========================================= */
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  color: var(--primary);
+
+  font-size: 27px;
+  font-weight: 700;
+
+  white-space: nowrap;
+}
+
+.logo svg {
+  font-size: 31px;
+}
+
+
+/* =========================================
+   NAVIGATION
+========================================= */
+
+.nav {
+  display: flex;
+  align-items: center;
+
+  gap: 30px;
+}
+
+.nav a {
+  position: relative;
+
+  color: var(--text);
+
+  font-size: 15px;
+  font-weight: 500;
+
+  padding: 8px 0;
+
+  transition: color 0.2s ease;
+}
+
+
+/* Hover */
+
+.nav a:hover {
+  color: var(--primary);
+}
+
+
+/* Active */
+
+.nav a.active {
+  color: var(--primary);
+  font-weight: 600;
+}
+
+
+/* Active underline */
+
+.nav a:not(.register-btn)::after {
+  content: "";
+
+  position: absolute;
+
+  left: 0;
+  bottom: 0;
+
+  width: 0;
+  height: 2px;
+
+  background: var(--primary);
+
+  border-radius: 5px;
+
+  transition: width 0.2s ease;
+}
+
+.nav a:not(.register-btn):hover::after,
+.nav a:not(.register-btn).active::after {
+  width: 100%;
+}
+
+
+/* =========================================
+   REGISTER BUTTON
+========================================= */
+
+.register-btn {
+  padding: 10px 20px !important;
+
+  border-radius: 9px;
+
+  background: var(--primary);
+
+  color: white !important;
+
+  font-weight: 600 !important;
+
+  transition: all 0.2s ease;
+}
+
+.register-btn:hover {
+  background: var(--primary-dark);
+
+  color: white !important;
+
+  transform: translateY(-1px);
+
+  box-shadow: 0 6px 15px rgba(37, 99, 235, 0.22);
+}
+
+
+/* Don't show underline on Register */
+
+.nav a.register-btn::after {
+  display: none;
+}
+
+
+/* =========================================
+   NOTIFICATION ICON
+========================================= */
+
+.icon-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 38px;
+  height: 38px;
+
+  border-radius: 50%;
+
+  color: var(--text) !important;
+
+  transition: all 0.2s ease;
+}
+
+.icon-link:hover {
+  background: var(--primary-light);
+
+  color: var(--primary) !important;
+}
+
+.icon-link::after {
+  display: none !important;
+}
+
+
+/* =========================================
+   PROFILE
+========================================= */
+
+.profile-wrapper {
+  position: relative;
+
+  display: flex;
+  align-items: center;
+}
+
+
+.profile-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  padding: 7px 10px;
+
+  border: 1px solid transparent;
+  border-radius: 10px;
+
+  background: transparent;
+
+  color: var(--text);
+
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: all 0.2s ease;
+}
+
+.profile-button:hover {
+  background: var(--primary-light);
+
+  color: var(--primary);
+}
+
+.profile-button svg {
+  font-size: 25px;
+}
+
+
+/* =========================================
+   PROFILE DROPDOWN
+========================================= */
+
+.profile-dropdown {
+  position: absolute;
+
+  top: calc(100% + 12px);
+  right: 0;
+
+  width: 275px;
+
+  padding: 8px;
+
+  background: white;
+
+  border: 1px solid var(--border);
+
+  border-radius: 14px;
+
+  box-shadow: var(--shadow-lg);
+
+  z-index: 9999;
+
+  animation: profileDropdown 0.18s ease;
+}
+
+
+@keyframes profileDropdown {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+/* =========================================
+   PROFILE HEADER
+========================================= */
+
+.profile-dropdown-header {
+  display: flex;
+  align-items: center;
+
+  gap: 12px;
+
+  padding: 13px;
+}
+
+.profile-dropdown-header > svg {
+  flex-shrink: 0;
+
+  font-size: 42px;
+
+  color: var(--primary);
+}
+
+.profile-dropdown-header div {
+  min-width: 0;
+
+  display: flex;
+  flex-direction: column;
+}
+
+.profile-dropdown-header strong {
+  color: var(--navy);
+
+  font-size: 15px;
+
+  margin-bottom: 2px;
+}
+
+.profile-dropdown-header span {
+  color: var(--text-muted);
+
+  font-size: 12px;
+
+  overflow: hidden;
+
+  text-overflow: ellipsis;
+
+  white-space: nowrap;
+}
+
+
+/* =========================================
+   DIVIDER
+========================================= */
+
+.profile-divider {
+  height: 1px;
+
+  margin: 5px 0;
+
+  background: var(--border);
+}
+
+
+/* =========================================
+   DROPDOWN ITEMS
+========================================= */
+
+.dropdown-item {
+  width: 100%;
+
+  display: flex;
+  align-items: center;
+
+  gap: 12px;
+
+  padding: 11px 12px;
+
+  border: none;
+
+  border-radius: 9px;
+
+  background: transparent;
+
+  color: var(--text);
+
+  font-family: inherit;
+
+  font-size: 14px;
+
+  text-align: left;
+
+  cursor: pointer;
+
+  transition: all 0.2s ease;
+}
+
+.dropdown-item:hover {
+  background: var(--primary-light);
+
+  color: var(--primary);
+}
+
+.dropdown-item svg {
+  width: 18px;
+
+  font-size: 16px;
+}
+
+
+/* =========================================
+   LOGOUT
+========================================= */
+
+.logout-item {
+  color: var(--danger);
+}
+
+.logout-item:hover {
+  background: #fef2f2;
+
+  color: var(--danger);
+}
+
+
+/* =========================================
+   MOBILE MENU ICON
+========================================= */
+
+.menu-icon {
+  display: none;
+
+  color: var(--navy);
+
+  font-size: 25px;
+
+  cursor: pointer;
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 768px) {
+
+  .navbar-container {
+    height: 68px;
+  }
+
+
+  .logo {
+    font-size: 23px;
+  }
+
+  .logo svg {
+    font-size: 27px;
+  }
+
+
+  .menu-icon {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 40px;
+    height: 40px;
+
+    border-radius: 8px;
+
+    transition: 0.2s ease;
+  }
+
+  .menu-icon:hover {
+    background: var(--primary-light);
+
+    color: var(--primary);
+  }
+
+
+  /* Mobile navigation */
+
+  .nav {
+    position: absolute;
+
+    top: 68px;
+    left: 0;
+
+    width: 100%;
+
+    padding: 22px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+
+    gap: 5px;
+
+    background: white;
+
+    border-top: 1px solid var(--border);
+
+    box-shadow: 0 12px 25px rgba(15, 23, 42, 0.08);
+
+    transform: translateY(-15px);
+
+    opacity: 0;
+
+    visibility: hidden;
+
+    transition: all 0.25s ease;
+  }
+
+
+  .nav.active {
+    transform: translateY(0);
+
+    opacity: 1;
+
+    visibility: visible;
+  }
+
+
+  .nav a {
+    width: 100%;
+
+    padding: 12px 14px;
+
+    border-radius: 8px;
+  }
+
+
+  .nav a:hover,
+  .nav a.active {
+    background: var(--primary-light);
+  }
+
+
+  .nav a:not(.register-btn)::after {
+    display: none;
+  }
+
+
+  /* Register */
+
+  .register-btn {
+    text-align: center;
+
+    margin-top: 6px;
+  }
+
+
+  /* Notification */
+
+  .icon-link {
+    justify-content: flex-start;
+
+    width: 100%;
+  }
+
+
+  /* Profile */
+
+  .profile-wrapper {
+    width: 100%;
+  }
+
+
+  .profile-button {
+    width: 100%;
+
+    justify-content: flex-start;
+
+    padding: 12px 14px;
+  }
+
+
+  /* Dropdown */
+
+  .profile-dropdown {
+    position: static;
+
+    width: 100%;
+
+    margin-top: 5px;
+
+    box-shadow: none;
+
+    border: 1px solid var(--border);
+  }
+}
+
+
+/* =========================================
+   SMALL PHONES
+========================================= */
+
+@media (max-width: 420px) {
+
+  .navbar-container {
+    width: 94%;
+  }
+
+  .logo {
+    font-size: 21px;
+  }
+
+  .logo svg {
+    font-size: 25px;
+  }
+
+}

@@ -1,0 +1,31 @@
+.sort-container{
+
+display:flex;
+
+align-items:center;
+
+gap:15px;
+
+margin-bottom:25px;
+
+justify-content:flex-end;
+
+}
+
+.sort-container label{
+
+font-weight:600;
+
+}
+
+.sort-container select{
+
+padding:10px 14px;
+
+border-radius:10px;
+
+border:1px solid #d1d5db;
+
+background:white;
+
+}
