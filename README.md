@@ -56,7 +56,11 @@ The repository currently does not contain committed application screenshots. Add
 When the files are added, embed them using Markdown, for example:
 
 ```md
-![Scholarship listing](docs/screenshots/scholarships.png)
+### Home Page
+![ScholarHub Home](docs/screenshots/home.png)
+
+### Student Login
+![ScholarHub Login](docs/screenshots/login.png)
 ```
 
 ## Technology stack
