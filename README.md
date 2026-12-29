@@ -1,16 +1,93 @@
-# React + Vite
+# 🎓 ScholarHub – Full-Stack Scholarship Portal
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+ScholarHub is a full-stack web application designed to help students discover and explore scholarship opportunities in India and abroad. It provides an easy-to-use platform for finding scholarships based on eligibility, course, country, and other relevant criteria.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Scholarship Discovery:** Browse available scholarship opportunities.
+- **Smart Filtering:** Filter scholarships based on eligibility, country, course, and deadlines.
+- **User Authentication:** Secure registration and login using JWT.
+- **Student Profiles:** Manage student information.
+- **Search Functionality:** Easily find relevant scholarships.
+- **Responsive UI:** User-friendly interface across devices.
 
-## React Compiler
+## 🛠️ Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+| Technology | Purpose |
+|---|---|
+| React.js | Frontend development |
+| JavaScript | Application logic |
+| Node.js | Backend runtime |
+| Express.js | REST API development |
+| MongoDB | Database |
+| JWT | Authentication |
 
-## Expanding the ESLint configuration
+## 📁 Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```text
+ScholarHub/
+├── client/
+│   ├── src/
+│   └── package.json
+│
+├── server/
+│   ├── controllers/
+│   ├── models/
+│   ├── routes/
+│   ├── middleware/
+│   ├── server.js
+│   └── package.json
+│
+└── README.md
+```
+
+## ⚙️ Installation & Setup
+
+**1. Clone the repository**
+
+```bash
+git clone <your-repository-url>
+cd ScholarHub
+```
+
+**2. Install frontend dependencies**
+
+```bash
+cd client
+npm install
+npm run dev
+```
+
+**3. Install backend dependencies**
+
+Open another terminal:
+
+```bash
+cd server
+npm install
+npm start
+```
+
+## 🔐 Environment Variables
+
+Create a `.env` file inside the server folder:
+
+```env
+PORT=5000
+MONGO_URI=your_mongodb_connection_string
+JWT_SECRET=your_jwt_secret
+```
+
+## 🎯 Project Objective
+
+To simplify scholarship discovery by providing students with a centralized platform to explore educational funding opportunities and identify scholarships relevant to their academic profiles.
+
+## 👩‍💻 Developed By
+
+**Latha Sri Gattupalli**
+
+Full-Stack Developer | Aspiring Software Engineer
+
+---
+
+⭐ If you find this project useful, consider giving it a star!
