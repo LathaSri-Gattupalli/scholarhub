@@ -2,7 +2,7 @@ import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { createScholarship } from "../../services/scholarshipService";
 import useAuth from "../../hooks/useAuth";
-import "./AddScholarship.css";
+import "./Addscholarship.css";
 
 const AddScholarship = () => {
   const { user, token } = useAuth();
